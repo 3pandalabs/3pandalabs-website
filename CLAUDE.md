@@ -27,6 +27,8 @@ Card states: a live app is an `<a class="app-card app-card-live">`; a not-yet-pu
 
 **Go-to-market focus (2026-11-25, owner decision):** only **AdVault** and **SiteVault** are presented on the home grid (first and second, live `<a>` cards) — the two local-business products. **MealMargin was removed** (no longer in plans). RentVault, RsvpVault, BorrowVault, TransitVault and SpendVault are shown as **Coming soon** `app-card-soon` buttons even though some are technically live, as a deliberate marketing choice — do NOT re-link them to their subdomains without the owner's say-so. (Trade-off: this home page was the main inbound-link discovery path for those app subdomains, so they lose that link while presented as coming soon.)
 
+**Update 2026-11-28 (Google for Startups reapply, owner decision):** RsvpVault is now a live `<a>` card too (AdVault, SiteVault, RsvpVault). The grid is split into two sections: `Live now` (`.app-grid-live`) and `Coming soon` (`.app-grid-soon`), each under an `h3.apps-sub`. SpendVault stays Coming soon for now. Copy must not sound like an agency (Google rejected on 2026-11-24 for "consultancy/agency"): the kicker is "USA-based software company" (not "studio", not "startup"). Card pricing must match the live apps: AdVault is from $55 a month with no contract, SiteVault is a yearly plan from $49, and RsvpVault is free; paid video invites stay off the card until they're public.
+
 ## Editing
 Both files are small enough to read in full when making changes — no partial-read shortcuts needed. No tests, no lint config, no CI beyond Vercel's own build/deploy on push.
 

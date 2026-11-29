@@ -551,3 +551,12 @@ section.hx:has(.ogrid) { overflow-x: clip; }
 .legal .contact-error { margin: 0; color: #b91c1c; }
 @media (prefers-color-scheme: dark) { .legal .contact-error { color: #fca5a5; } }
 .legal .contact-sent { padding: 0.9rem 1.1rem; border: 1px solid var(--accent); border-radius: 10px; color: var(--fg); }
+
+/* Live and coming-soon apps in separate sections (2026-11-28). */
+.apps-sub { font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-muted); margin: 0 0 .75rem; }
+.app-grid-live { margin-bottom: 2.5rem; }
+@media (min-width: 900px) {
+  .app-grid-live { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .app-grid-soon { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .app-grid-live .app-card-live, .app-grid-soon .app-card { grid-column: span 1; }
+}

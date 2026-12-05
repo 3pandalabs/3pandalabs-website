@@ -566,3 +566,5 @@ section.hx:has(.ogrid) { overflow-x: clip; }
 .partners-in { max-width: var(--max-width); margin: 0 auto; }
 .partners-list { margin: 0 0 .35rem; font-weight: 600; color: var(--fg); }
 .partners-note { margin: 0; font-size: .85rem; color: var(--fg-muted); max-width: 60ch; }
+.footer-partners { flex-basis: 100%; grid-column: 1 / -1; margin: 0.25rem 0 0; font-size: .8rem; color: var(--fg-muted); }
+.footer-partners a { color: inherit; text-decoration: underline; }

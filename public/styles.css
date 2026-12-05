@@ -560,3 +560,9 @@ section.hx:has(.ogrid) { overflow-x: clip; }
   .app-grid-soon { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .app-grid-live .app-card-live, .app-grid-soon .app-card { grid-column: span 1; }
 }
+
+/* Affiliate partners (2026-12-04). Plain text names, disclosure beside them. */
+.partners { padding: 0 1.5rem 3rem; }
+.partners-in { max-width: var(--max-width); margin: 0 auto; }
+.partners-list { margin: 0 0 .35rem; font-weight: 600; color: var(--fg); }
+.partners-note { margin: 0; font-size: .85rem; color: var(--fg-muted); max-width: 60ch; }

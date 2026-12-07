@@ -29,6 +29,8 @@ Card states: a live app is an `<a class="app-card app-card-live">`; a not-yet-pu
 
 **Update 2026-11-28 (Google for Startups reapply, owner decision):** RsvpVault is now a live `<a>` card too (AdVault, SiteVault, RsvpVault). The grid is split into two sections: `Live now` (`.app-grid-live`) and `Coming soon` (`.app-grid-soon`), each under an `h3.apps-sub`. SpendVault stays Coming soon for now. **2026-12-04:** HoaVault, StoryVault, PrepVault and LeaseVault (new US apps; web live, public APIs waiting on DNS, legal review of their terms pending) added as Coming soon buttons, not linked and not yet in the terms/privacy app lists. Re-link them as live `<a>` cards only with the owner's say-so. Copy must not sound like an agency (Google rejected on 2026-11-24 for "consultancy/agency"): the kicker is "USA-based software company" (not "studio", not "startup"). No prices on the app cards (owner decision 2026-11-28); the business model is signalled only by the intro line "Free to start, with paid plans." Any claim on a card must be true for the live app (e.g. no "paid video invites" for RsvpVault until they're public).
 
+**Update 2026-12-07 (owner say-so):** TransitVault is now a live `<a>` card (`transitvault.3pandalabs.com`), moved out of Coming soon in both the apps grid (`Live now`: AdVault, SiteVault, RsvpVault, TransitVault) and the hero orbit (ring `r1` now four `big` sats at 0/90/180/270; `r2` three soon sats at 60/180/300). Section lede now reads "Four apps live today". Still Coming soon: RentVault, BorrowVault, SpendVault.
+
 ## Editing
 Both files are small enough to read in full when making changes — no partial-read shortcuts needed. No tests, no lint config, no CI beyond Vercel's own build/deploy on push.
 

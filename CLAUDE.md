@@ -31,6 +31,8 @@ Card states: a live app is an `<a class="app-card app-card-live">`; a not-yet-pu
 
 **Update 2026-12-07 (owner say-so):** TransitVault is now a live `<a>` card (`transitvault.3pandalabs.com`), moved out of Coming soon in both the apps grid (`Live now`: AdVault, SiteVault, RsvpVault, TransitVault) and the hero orbit (ring `r1` now four `big` sats at 0/90/180/270; `r2` three soon sats at 60/180/300). Section lede now reads "Four apps live today". Still Coming soon: RentVault, BorrowVault, SpendVault.
 
+**Update 2026-12-31 (owner say-so):** StoryVault is live: card in `Live now`, orbit ring `r1` has seven `big` sats about 51deg apart, and it is in the terms/privacy app lists. Its card is a `<div>` with two links (site + Google Play), because links cannot be nested; `.app-card-main` stretches over the card and `.app-card-play` sits above it.
+
 ## Editing
 Both files are small enough to read in full when making changes — no partial-read shortcuts needed. No tests, no lint config, no CI beyond Vercel's own build/deploy on push.
 

@@ -560,3 +560,10 @@ section.hx:has(.ogrid) { overflow-x: clip; }
   .app-grid-soon { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .app-grid-live .app-card-live, .app-grid-soon .app-card { grid-column: span 1; }
 }
+
+/* A live card with two links: the title link covers the card, the Google Play link sits above it. */
+div.app-card-live { position: relative; }
+.app-card-main { color: inherit; text-decoration: none; }
+.app-card-main::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.app-card-main:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 2px; }
+.app-card-play { position: relative; z-index: 1; display: inline-block; padding: 0.25rem 0; color: var(--accent); font-weight: 600; }
